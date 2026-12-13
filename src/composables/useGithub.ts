@@ -1,6 +1,6 @@
 import { reactive, readonly, ref } from 'vue'
 
-export type RepoName = 'minidocs' | 'halo-theme-cosolar' | 'miniwho'
+export type RepoName = 'minidocs' | 'minidesk' | 'halo-theme-cosolar' | 'miniwho' | 'minispeed'
 
 export interface RepoStat {
   stars: number
@@ -8,25 +8,36 @@ export interface RepoStat {
   htmlUrl: string
 }
 
-const REPOS: RepoName[] = ['minidocs', 'halo-theme-cosolar', 'miniwho']
-const CACHE_KEY = 'minims:github:v1'
+const REPOS: RepoName[] = ['minidocs', 'minidesk', 'halo-theme-cosolar', 'miniwho', 'minispeed']
+const CACHE_KEY = 'minims:github:v2'
 const CACHE_TTL = 30 * 60 * 1000
 
+/* 构建时的真实值，请求失败或首次渲染时先顶上 */
 const FALLBACK: Record<RepoName, RepoStat> = {
   minidocs: {
-    stars: 1,
-    pushedAt: '2026-10-15T00:51:42Z',
+    stars: 7,
+    pushedAt: '2026-12-10T00:11:20Z',
     htmlUrl: 'https://github.com/cosolar/minidocs',
   },
+  minidesk: {
+    stars: 2,
+    pushedAt: '2026-11-20T02:09:25Z',
+    htmlUrl: 'https://github.com/cosolar/minidesk',
+  },
   'halo-theme-cosolar': {
-    stars: 19,
-    pushedAt: '2026-10-19T02:07:01Z',
+    stars: 27,
+    pushedAt: '2026-12-10T06:24:37Z',
     htmlUrl: 'https://github.com/cosolar/halo-theme-cosolar',
   },
   miniwho: {
-    stars: 1,
-    pushedAt: '2026-10-26T02:34:28Z',
+    stars: 12,
+    pushedAt: '2026-12-04T05:22:16Z',
     htmlUrl: 'https://github.com/cosolar/miniwho',
+  },
+  minispeed: {
+    stars: 1,
+    pushedAt: '2026-12-13T02:34:57Z',
+    htmlUrl: 'https://github.com/cosolar/minispeed',
   },
 }
 

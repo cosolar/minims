@@ -3,37 +3,46 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover" />
-    <title>极简软件 Minims · 把复杂留给自己，把简单留给你</title>
+    <title>极简软件 Minims · 五款开源工具，把复杂留给自己</title>
     <meta
       name="description"
-      content="极简软件 Minims 是 Cosolar 维护的开源软件集合：MiniDocs 极简知识库、极简笔记 Halo 主题、MiniWho 极简简历。全部开源、可自托管，没有广告与付费墙。"
+      content="极简软件 Minims 是 Cosolar 维护的开源软件集合：极简智库 MiniDocs、极简工作台 MiniDesk、极简笔记 Halo 主题、极简简历 MiniWho、极简快传 MiniSpeed。全部开源、可自托管，没有广告与付费墙。"
     />
-    <meta name="keywords" content="极简软件,Minims,MiniDocs,极简知识库,极简笔记,halo-theme-cosolar,MiniWho,极简简历,开源,自托管" />
+    <meta
+      name="keywords"
+      content="极简软件,Minims,MiniDocs,极简智库,极简知识库,MiniDesk,极简工作台,极简笔记,halo-theme-cosolar,MiniWho,极简简历,MiniSpeed,极简快传,文件传输,开源,自托管"
+    />
     <meta name="author" content="Cosolar" />
-    <meta name="theme-color" content="#f7f5ef" id="theme-color" />
+    <meta name="theme-color" content="#f4f1e9" id="theme-color" />
     <link rel="canonical" href="https://www.minims.cn/" />
-    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="64x64" href="/favicon.png" />
     <link rel="apple-touch-icon" href="/apple-touch-icon.png" />
 
     <meta property="og:type" content="website" />
     <meta property="og:site_name" content="极简软件 Minims" />
-    <meta property="og:title" content="极简软件 Minims · 把复杂留给自己，把简单留给你" />
+    <meta property="og:title" content="极简软件 Minims · 五款开源工具，把复杂留给自己" />
     <meta
       property="og:description"
-      content="三款开源、可自托管的极简工具：知识库、博客主题与在线简历。没有广告，没有付费墙。"
+      content="知识库、工作台、博客主题、在线简历、快传——五款开源、可自托管的极简工具。没有广告，没有付费墙。"
     />
     <meta property="og:url" content="https://www.minims.cn/" />
     <meta property="og:image" content="https://www.minims.cn/og-cover.png" />
     <meta property="og:image:type" content="image/png" />
     <meta property="og:image:width" content="1200" />
     <meta property="og:image:height" content="630" />
-    <meta property="og:image:alt" content="极简软件 Minims：把复杂留给自己，把简单留给你。三款开源、可自托管的效率工具。" />
+    <meta
+      property="og:image:alt"
+      content="极简软件 Minims：把复杂留给自己，把简单留给你。五款开源、可自托管的效率工具。"
+    />
     <meta property="og:locale" content="zh_CN" />
     <meta name="twitter:card" content="summary_large_image" />
     <meta name="twitter:title" content="极简软件 Minims" />
-    <meta name="twitter:description" content="把复杂留给自己，把简单留给你。三款开源、可自托管的极简工具。" />
+    <meta
+      name="twitter:description"
+      content="把复杂留给自己，把简单留给你。五款开源、可自托管的极简工具。"
+    />
     <meta name="twitter:image" content="https://www.minims.cn/og-cover.png" />
-    <meta name="twitter:image:alt" content="极简软件 Minims：三款开源、可自托管的效率工具。" />
+    <meta name="twitter:image:alt" content="极简软件 Minims：五款开源、可自托管的效率工具。" />
 
     <link rel="preconnect" href="https://fastly.jsdelivr.net" crossorigin />
     <link
@@ -63,7 +72,7 @@
           root.classList.toggle('dark', theme === 'dark')
           root.style.colorScheme = theme
           var meta = document.getElementById('theme-color')
-          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0f1310' : '#f7f5ef')
+          if (meta) meta.setAttribute('content', theme === 'dark' ? '#0a0e0b' : '#f4f1e9')
         } catch (e) {}
       })()
     </script>
@@ -76,12 +85,12 @@
             "@type": "Organization",
             "name": "极简软件 Minims",
             "url": "https://www.minims.cn/",
-            "logo": "https://www.minims.cn/favicon.svg",
+            "logo": "https://www.minims.cn/favicon.png",
             "sameAs": ["https://github.com/cosolar"]
           },
           {
             "@type": "SoftwareApplication",
-            "name": "MiniDocs 极简知识库",
+            "name": "MiniDocs 极简智库",
             "applicationCategory": "BusinessApplication",
             "operatingSystem": "Web",
             "url": "https://docs.minims.cn",
@@ -90,7 +99,16 @@
           },
           {
             "@type": "SoftwareApplication",
-            "name": "halo-theme-cosolar 极简笔记",
+            "name": "MiniDesk 极简工作台",
+            "applicationCategory": "BusinessApplication",
+            "operatingSystem": "Web",
+            "url": "https://desk.minims.cn",
+            "description": "可自托管的个人效率工作台：待办、日历、笔记、项目、记账与学习记录从同一个首页进入。",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "MiniNote 极简笔记",
             "applicationCategory": "DesignApplication",
             "operatingSystem": "Halo 2.x",
             "url": "https://note.minims.cn",
@@ -104,6 +122,15 @@
             "operatingSystem": "Web",
             "url": "https://who.minims.cn",
             "description": "开源、免费、可自托管的在线简历工作台，结构化编辑、A4 模板与服务端 PDF 导出。",
+            "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
+          },
+          {
+            "@type": "SoftwareApplication",
+            "name": "MiniSpeed 极简快传",
+            "applicationCategory": "UtilitiesApplication",
+            "operatingSystem": "Web",
+            "url": "https://speed.minims.cn",
+            "description": "可自托管的文件与文本分享服务：免登录上传、6 位提取码、加密落盘与到期自动销毁。",
             "offers": { "@type": "Offer", "price": "0", "priceCurrency": "CNY" }
           }
         ]

@@ -21,7 +21,7 @@ function applyTheme(next: Theme, persist: boolean) {
   root.style.colorScheme = next
 
   const meta = document.getElementById('theme-color')
-  if (meta) meta.setAttribute('content', next === 'dark' ? '#0f1310' : '#f7f5ef')
+  if (meta) meta.setAttribute('content', next === 'dark' ? '#0a0e0b' : '#f4f1e9')
 
   if (persist) {
     try {

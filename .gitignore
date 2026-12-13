@@ -3,3 +3,6 @@ dist/
 .idea/
 *.local
 .DS_Store
+
+# 工作区数据（助手记忆、临时缓存），不入库
+.workbuddy/
